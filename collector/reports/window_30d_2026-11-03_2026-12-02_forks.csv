@@ -157,6 +157,7 @@ database-llama-index-vector-stores-gaussdb,1,0,0
 cloudnative-harbor,1,0,0
 ai-customer_insight_deep_research,1,0,1
 solution-as-code-internal,1,0,0
+chrome-template-editor,1,0,2
 Myolotrain-sac,1,0,0
 retail-solution-E-commerce-shop-based-magento,0,0,0
 cloud-operations-solution-deploy-a-source-code-build-system-based-on-jenkins,0,0,0
@@ -242,7 +243,6 @@ database-langchain-gaussdb-sync,0,0,0
 database-n8n-gaussdb,0,0,0
 argo-workflow-installation-for-cce,0,0,0
 sac-cicd,0,0,0
-chrome-template-editor,0,0,1
 enterprise-serverless-todo,0,0,0
 enterprise-observability,0,0,0
 government-tak-server,0,0,0
