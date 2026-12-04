@@ -1,6 +1,6 @@
 ﻿repo,forks,stars,open_issues
 iaas-mcp-server,25,52,21
-database-gaussdb-drivers,16,22,2
+database-gaussdb-drivers,16,23,2
 database-gaussdb-ecosystem,16,10,5
 ai-huaweicloud-agent,10,4,0
 cloudrobo-samples,8,3,1
@@ -156,8 +156,8 @@ database-pygsvector,1,1,0
 database-llama-index-vector-stores-gaussdb,1,0,0
 cloudnative-harbor,1,0,0
 ai-customer_insight_deep_research,1,0,1
-solution-as-code-internal,1,0,0
-chrome-template-editor,1,0,2
+solution-as-code-internal,1,0,1
+chrome-template-editor,1,0,1
 Myolotrain-sac,1,0,0
 retail-solution-E-commerce-shop-based-magento,0,0,0
 cloud-operations-solution-deploy-a-source-code-build-system-based-on-jenkins,0,0,0
