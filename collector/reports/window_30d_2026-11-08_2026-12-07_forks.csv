@@ -19,7 +19,6 @@ database-dbeaver,4,2,0
 cloud-operations-open-source-image-repos,3,1,0
 cloudnative-cert-manager-webhook-huawei,3,1,0
 database-gaussdb-r2dbc,2,2,1
-database-gaussdb-php,2,0,0
 iaas-dolphinscheduler-image,2,0,0
 database-hbase-image,2,0,0
 iaas-spark-image,2,0,0
@@ -36,6 +35,7 @@ security-encryption-sdk-java,1,1,0
 cloud-operations-solution-batch-reinstall-os,1,0,0
 cloud-foundation-huaweicloudtoolkit,1,1,0
 migration-flink-cdc,1,0,0
+database-gaussdb-php,1,0,0
 ai-agent-architecture,1,0,0
 database-flair-image,1,0,0
 cloudnative-kestra-image,1,0,0
@@ -118,8 +118,6 @@ application-modernization-jenkins-image,1,0,0
 database-neo4j-image,1,0,0
 ai-mcp-server-marketplace,1,2,0
 ai-openmemory-mcp-image,1,0,0
-database-pdo_gaussdb,1,0,0
-database-pecl-gaussdb,1,0,0
 ai-openface-image,1,0,0
 database-mysql-image,1,0,0
 cloudnative-nsq-image,1,0,0
@@ -156,7 +154,7 @@ database-pygsvector,1,1,0
 database-llama-index-vector-stores-gaussdb,1,0,0
 cloudnative-harbor,1,0,0
 ai-customer_insight_deep_research,1,0,1
-solution-as-code-internal,1,0,0
+solution-as-code-internal,1,0,1
 chrome-template-editor,1,0,1
 Myolotrain-sac,1,0,0
 retail-solution-E-commerce-shop-based-magento,0,0,0
@@ -200,6 +198,8 @@ powerjob-image,0,0,0
 apollo-image,0,0,0
 database-diesel,0,0,0
 database-gaussdb-examples-rust,0,0,0
+database-pdo_gaussdb,0,0,0
+database-pecl-gaussdb,0,0,0
 velero-plugin-for-huaweicloud,0,0,2
 external-dns-huaweicloud-webhook,0,0,1
 machine-api-provider-huawei,0,0,1
