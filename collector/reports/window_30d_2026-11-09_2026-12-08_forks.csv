@@ -153,9 +153,10 @@ cloudnative-argo-workflows,1,0,0
 database-pygsvector,1,1,0
 database-llama-index-vector-stores-gaussdb,1,0,0
 cloudnative-harbor,1,0,0
+paas-cce-resource-manager,1,2,0
 ai-customer_insight_deep_research,1,0,1
-solution-as-code-internal,1,0,1
-chrome-template-editor,1,0,1
+solution-as-code-internal,1,0,0
+chrome-template-editor,1,0,2
 Myolotrain-sac,1,0,0
 retail-solution-E-commerce-shop-based-magento,0,0,0
 cloud-operations-solution-deploy-a-source-code-build-system-based-on-jenkins,0,0,0
@@ -220,7 +221,6 @@ cloudnative-distribution,0,0,0
 database-mem0-gaussdb,0,0,1
 database-gaussdb-seata,0,0,0
 iaas-cloud-aercurity-assessment,0,0,0
-paas-cce-resource-manager,0,2,0
 ai-insight-tools,0,2,0
 migration-rvtoolsvmware,0,2,0
 auto-workflows,0,0,0
