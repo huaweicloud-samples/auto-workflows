@@ -3,7 +3,7 @@ iaas-mcp-server,25,52,21
 database-gaussdb-drivers,16,23,2
 database-gaussdb-ecosystem,16,10,5
 ai-huaweicloud-agent,10,4,0
-cloudrobo-samples,8,3,1
+cloudrobo-samples,8,3,2
 database-gaussdb-node,7,3,1
 database-gaussdb-dotnet,7,12,2
 cloudnative-cluster-api-provider-huawei,6,8,11
