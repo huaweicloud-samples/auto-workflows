@@ -443,3 +443,4 @@ cloud-native-security-saas-factory-postgresql-rls,0,0,0
 lean-governance-ecs-gitlab-runner,0,0,0
 distributed-x-infrastructure-mount-fsx-on-ecs,0,0,0
 lean-governance-ecs-auto-scaling-agents,0,0,0
+database-gaussdb-xorm,0,0,0
