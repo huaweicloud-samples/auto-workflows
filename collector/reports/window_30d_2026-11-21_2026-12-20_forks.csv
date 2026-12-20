@@ -5,7 +5,7 @@ database-gaussdb-ecosystem,16,10,5
 ai-huaweicloud-agent,10,4,0
 database-gaussdb-node,8,3,2
 cloudrobo-samples,8,3,2
-database-gaussdb-dotnet,7,12,2
+database-gaussdb-dotnet,7,12,0
 cloudnative-cluster-api-provider-huawei,6,8,11
 database-gaussdb-python,6,4,2
 database-gaussdb-go,6,19,1
@@ -17,7 +17,7 @@ database-gaussdb-efcore,4,4,0
 iaas-flink-image,4,1,0
 database-dbeaver,4,2,0
 cloud-operations-open-source-image-repos,3,1,0
-cloudnative-cert-manager-webhook-huawei,3,1,0
+cloudnative-cert-manager-webhook-huawei,3,1,1
 database-gaussdb-r2dbc,2,2,1
 iaas-dolphinscheduler-image,2,0,0
 database-hbase-image,2,0,0
