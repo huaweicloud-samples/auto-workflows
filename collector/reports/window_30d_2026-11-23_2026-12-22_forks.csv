@@ -4,7 +4,7 @@ database-gaussdb-drivers,16,23,2
 database-gaussdb-ecosystem,16,10,5
 ai-huaweicloud-agent,10,4,0
 database-gaussdb-node,8,3,2
-cloudrobo-samples,8,3,2
+cloudrobo-samples,8,3,3
 database-gaussdb-dotnet,7,12,0
 cloudnative-cluster-api-provider-huawei,6,8,11
 database-gaussdb-python,6,4,2
@@ -16,8 +16,8 @@ database-gaussdb-python-async,4,4,0
 database-gaussdb-efcore,4,4,0
 iaas-flink-image,4,1,0
 database-dbeaver,4,2,0
+cloudnative-cert-manager-webhook-huawei,4,1,2
 cloud-operations-open-source-image-repos,3,1,0
-cloudnative-cert-manager-webhook-huawei,3,1,1
 database-gaussdb-r2dbc,2,2,1
 iaas-dolphinscheduler-image,2,0,0
 database-hbase-image,2,0,0
@@ -157,6 +157,7 @@ paas-cce-resource-manager,1,2,0
 ai-customer_insight_deep_research,1,0,1
 solution-as-code-internal,1,0,0
 chrome-template-editor,1,0,2
+database-crewai-gaussdb,1,0,1
 Myolotrain-sac,1,0,0
 retail-solution-E-commerce-shop-based-magento,0,0,0
 cloud-operations-solution-deploy-a-source-code-build-system-based-on-jenkins,0,0,0
@@ -252,7 +253,6 @@ enterprise-synthetic-document-generator,0,0,0
 enterprise-knowledge-graph-visualization,0,0,0
 database-lightrag-gaussdb,0,0,0
 modelarts-vllm-ascend-deploy-skill,0,1,1
-database-crewai-gaussdb,0,0,0
 database-superagi-gaussdb,0,1,0
 media-cloud-serverless-architecture,0,0,0
 database-gaussdb-php-driver,0,0,0
