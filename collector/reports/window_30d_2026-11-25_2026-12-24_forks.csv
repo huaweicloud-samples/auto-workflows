@@ -1,7 +1,7 @@
 ﻿repo,forks,stars,open_issues
 iaas-mcp-server,25,54,21
 database-gaussdb-drivers,16,23,2
-database-gaussdb-ecosystem,16,10,6
+database-gaussdb-ecosystem,16,10,5
 ai-huaweicloud-agent,10,4,0
 database-gaussdb-node,8,3,2
 cloudrobo-samples,8,3,3
@@ -11,7 +11,7 @@ database-gaussdb-python,6,4,2
 database-gaussdb-go,6,19,1
 database-gaussdb-rust,6,3,2
 ai-dify-tools,5,15,2
-database-gaussdb-flink-connector-jdbc,5,7,3
+database-gaussdb-flink-connector-jdbc,5,7,2
 database-gaussdb-python-async,4,4,0
 database-gaussdb-efcore,4,4,0
 iaas-flink-image,4,1,0
@@ -443,4 +443,4 @@ cloud-native-security-saas-factory-postgresql-rls,0,0,0
 lean-governance-ecs-gitlab-runner,0,0,0
 distributed-x-infrastructure-mount-fsx-on-ecs,0,0,0
 lean-governance-ecs-auto-scaling-agents,0,0,0
-database-gaussdb-xorm,0,0,1
+database-gaussdb-xorm,0,0,0
