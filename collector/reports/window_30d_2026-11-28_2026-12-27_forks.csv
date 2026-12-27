@@ -445,3 +445,6 @@ lean-governance-ecs-gitlab-runner,0,0,0
 distributed-x-infrastructure-mount-fsx-on-ecs,0,0,0
 lean-governance-ecs-auto-scaling-agents,0,0,0
 database-gaussdb-xorm,0,0,0
+sac_insight_validation,0,0,0
+sac_insight_spoon-knife,0,0,0
+sac_insight_deepseek-harness,0,0,0
