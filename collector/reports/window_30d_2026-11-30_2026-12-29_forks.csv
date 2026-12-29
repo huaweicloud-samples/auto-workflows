@@ -1,7 +1,7 @@
 ﻿repo,forks,stars,open_issues
 iaas-mcp-server,25,54,21
 database-gaussdb-drivers,16,23,2
-database-gaussdb-ecosystem,16,10,4
+database-gaussdb-ecosystem,16,11,4
 ai-huaweicloud-agent,10,4,0
 database-gaussdb-node,8,3,2
 cloudrobo-samples,8,3,3
@@ -445,3 +445,12 @@ lean-governance-ecs-gitlab-runner,0,0,0
 distributed-x-infrastructure-mount-fsx-on-ecs,0,0,0
 lean-governance-ecs-auto-scaling-agents,0,0,0
 database-gaussdb-xorm,0,0,0
+agentarts-multilingual-cs,0,0,0
+agentarts-ecommerce-order,0,0,0
+agentarts-compliance-rag,0,0,0
+agentarts-vip-memory,0,0,0
+agentarts-data-analyst,0,0,0
+agentarts-enterprise-connector,0,0,0
+agentarts-einvoice-compliance,0,0,0
+agentarts-claims-hitl,0,0,0
+agentarts-multi-country-report,0,0,0
