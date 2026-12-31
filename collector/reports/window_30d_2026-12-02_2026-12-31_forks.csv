@@ -29,6 +29,7 @@ database-gaussdb-django,2,1,3
 ai-openhands-image,2,0,0
 iaas-katib-image,2,0,0
 iaas-karpenter-provider-huawei,2,2,6
+partner-resource-hub,2,1,0
 cloud-operations-regionless-dataset,1,2,0
 cloud-operations-solution-serverless-video-transcoding,1,0,1
 security-encryption-sdk-java,1,1,0
@@ -159,7 +160,6 @@ solution-as-code-internal,1,0,0
 chrome-template-editor,1,0,2
 database-crewai-gaussdb,1,0,0
 Myolotrain-sac,1,0,0
-partner-resource-hub,1,0,0
 retail-solution-E-commerce-shop-based-magento,0,0,0
 cloud-operations-solution-deploy-a-source-code-build-system-based-on-jenkins,0,0,0
 cloud-foundation-solution-cdn-download-acceleration,0,0,0
